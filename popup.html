@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      width: 240px;
+      padding: 12px;
+      background: #f9fafb;
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      text-align: center;
+    }
+
+    .section {
+      background: #fff;
+      padding: 10px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+
+    label {
+      font-size: 13px;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    input[type="number"] {
+      width: 100%;
+      padding: 6px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .toggle {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+    }
+
+    .progress {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 8px;
+    }
+
+    button {
+      flex: 1;
+      padding: 8px;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button.secondary {
+      background: #16a34a;
+    }
+  </style>
+</head>
+
+<body>
+  <h3>Water Reminder</h3>
+
+  <div class="section">
+    <label>Interval (minutes)</label>
+    <input id="interval" type="number" min="1" />
+    <div class="toggle">
+      <input id="enabled" type="checkbox" />
+      <span>Enable reminder</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="progress">
+      Daily Goal: <strong>2L</strong><br />
+      Consumed: <strong><span id="consumed">0</span> ml</strong>
+    </div>
+
+    <div class="buttons">
+      <button id="drink250">+250 ml</button>
+      <button id="drink500" class="secondary">+500 ml</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
